@@ -19,6 +19,7 @@ changefreq: weekly
 <li><a href="/piece-du-mois/">La pièce du mois</a> : le chantier du mois, avec sa date et son budget.</li>
 <li><a href="/rangement/">Rangement</a> : les dix endroits où un petit appartement perd de la place, et ce qui les règle.</li>
 <li><a href="/cuisine/">La cuisine</a> : une cuisine de 4 mètres carrés qui sert vraiment à cuisiner.</li>
+<li><a href="/chambre/">La chambre</a> : un lit, un mur qui travaille, et trois erreurs à éviter.</li>
 <li><a href="/renovation/">Rénovation pas chère</a> : peinture, éclairage, ce qui se fait soi-même et ce qui ne se fait pas.</li>
 <li><a href="/ar/">العربية</a> : les pages essentielles en arabe.</li>
 </ul>
