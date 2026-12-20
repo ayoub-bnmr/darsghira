@@ -44,8 +44,8 @@ Network status: Adsterra (removed, its creatives could not be filtered), Hilltop
 
 ## Unfinished, and what to do next
 
-- Arabic covers three pages (home, storage, kitchen). French only: chambre, renovation, piece-du-mois, about, privacy.
-- 'La piece du mois' is the recurring commitment: monthly, `content/piece-du-mois.md`, with the next month's room named at the bottom.
+- Arabic covers five pages (home, storage, kitchen, bedroom, renovation). French only: piece-du-mois, about, privacy.
+- 'La piece du mois' is the recurring commitment: monthly, `content/piece-du-mois.md`.
 
 ## How this site is built and deployed
 
