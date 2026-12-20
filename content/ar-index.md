@@ -5,6 +5,7 @@ slug: ar
 layout: page
 lang: ar
 dir: rtl
+nav: ar
 label_home: الرئيسية
 label_updated: آخر تحديث
 date: 2026-12-20

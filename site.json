@@ -37,5 +37,27 @@
     "top": "",
     "bottom": ""
   },
-  "notfound": "<!doctype html><html lang=\"fr\"><head><meta charset=\"utf-8\"><title>Page introuvable | Dar Sghira</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/assets/style.css\"></head><body><main class=\"wrap\"><h1>Page introuvable</h1><p>Revenez à <a href=\"/\">l'accueil</a>.</p></main></body></html>"
+  "notfound": "<!doctype html><html lang=\"fr\"><head><meta charset=\"utf-8\"><title>Page introuvable | Dar Sghira</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/assets/style.css\"></head><body><main class=\"wrap\"><h1>Page introuvable</h1><p>Revenez à <a href=\"/\">l'accueil</a>.</p></main></body></html>",
+  "nav_ar": [
+    {
+      "slug": "piece-du-mois",
+      "label": "قطعة الشهر"
+    },
+    {
+      "slug": "ar/rangement",
+      "label": "التخزين"
+    },
+    {
+      "slug": "cuisine",
+      "label": "المطبخ"
+    },
+    {
+      "slug": "renovation",
+      "label": "الترميم"
+    },
+    {
+      "slug": "",
+      "label": "Français"
+    }
+  ]
 }
