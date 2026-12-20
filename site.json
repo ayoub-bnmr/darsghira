@@ -1,0 +1,41 @@
+{
+  "name": "Dar Sghira",
+  "tagline": "Habiter petit au Maroc : rangement, salon, cuisine et rénovation pas chère, avec la pièce du mois et les prix vérifiés.",
+  "base_url": "https://darsghira.surge.sh",
+  "default_lang": "fr",
+  "dir": "ltr",
+  "publisher": "Ayoub Bnmr",
+  "goatcounter": "https://darsghira.goatcounter.com/count",
+  "default_image": "assets/share.jpg",
+  "label_home": "Accueil",
+  "label_updated": "Mis à jour le",
+  "label_checked_sep": " · Vérifié le ",
+  "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
+  "nav": [
+    {
+      "slug": "piece-du-mois",
+      "label": "La pièce du mois"
+    },
+    {
+      "slug": "rangement",
+      "label": "Rangement"
+    },
+    {
+      "slug": "cuisine",
+      "label": "Cuisine"
+    },
+    {
+      "slug": "renovation",
+      "label": "Rénovation"
+    },
+    {
+      "slug": "ar",
+      "label": "العربية"
+    }
+  ],
+  "ads": {
+    "top": "",
+    "bottom": ""
+  },
+  "notfound": "<!doctype html><html lang=\"fr\"><head><meta charset=\"utf-8\"><title>Page introuvable | Dar Sghira</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/assets/style.css\"></head><body><main class=\"wrap\"><h1>Page introuvable</h1><p>Revenez à <a href=\"/\">l'accueil</a>.</p></main></body></html>"
+}
