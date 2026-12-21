@@ -10,7 +10,7 @@
   "label_home": "Accueil",
   "label_updated": "Mis à jour le",
   "label_checked_sep": " · Vérifié le ",
-  "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
+  "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at https://acscdn.com https://*.adcash.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
   "nav": [
     {
       "slug": "piece-du-mois",
@@ -34,8 +34,9 @@
     }
   ],
   "ads": {
-    "top": "",
-    "bottom": ""
+    "top": "<div>\n    <script type=\"text/javascript\">\n        aclib.runBanner({\n            zoneId: '12583510',\n        });\n    </script>\n</div>",
+    "mid": "<div>\n    <script type=\"text/javascript\">\n        aclib.runBanner({\n            zoneId: '12583510',\n        });\n    </script>\n</div>",
+    "bottom": "<div>\n    <script type=\"text/javascript\">\n        aclib.runBanner({\n            zoneId: '12583510',\n        });\n    </script>\n</div>"
   },
   "notfound": "<!doctype html><html lang=\"fr\"><head><meta charset=\"utf-8\"><title>Page introuvable | Dar Sghira</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/assets/style.css\"></head><body><main class=\"wrap\"><h1>Page introuvable</h1><p>Revenez à <a href=\"/\">l'accueil</a>.</p></main></body></html>",
   "nav_ar": [
@@ -59,5 +60,6 @@
       "slug": "",
       "label": "Français"
     }
-  ]
+  ],
+  "ads_lib": "<script id=\"aclib\" type=\"text/javascript\" src=\"//acscdn.com/script/aclib.js\"></script>"
 }
