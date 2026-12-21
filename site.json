@@ -61,5 +61,6 @@
       "label": "Français"
     }
   ],
-  "ads_lib": "<script id=\"aclib\" type=\"text/javascript\" src=\"//acscdn.com/script/aclib.js\"></script>"
+  "ads_lib": "<script id=\"aclib\" type=\"text/javascript\" src=\"//acscdn.com/script/aclib.js\"></script>",
+  "footer_note": "Prices are checked monthly; confirm at the shop before you buy."
 }
