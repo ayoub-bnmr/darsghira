@@ -10,7 +10,7 @@
   "label_home": "Accueil",
   "label_updated": "Mis à jour le",
   "label_checked_sep": " · Vérifié le ",
-  "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at https://acscdn.com https://*.adcash.com https://yamaexchange.com https://*.yamaexchange.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
+  "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://*.adsterra.com https://*.highperformanceformat.com https://*.bauval.org https://bauval.org https://gc.zgo.at https://acscdn.com https://*.adcash.com https://yamaexchange.com https://*.yamaexchange.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
   "nav": [
     {
       "slug": "piece-du-mois",
@@ -34,9 +34,9 @@
     }
   ],
   "ads": {
-    "top": "<div>\n    <script type=\"text/javascript\">\n        aclib.runBanner({\n            zoneId: '12583510',\n        });\n    </script>\n</div>",
-    "mid": "<div>\n    <script type=\"text/javascript\">\n        aclib.runBanner({\n            zoneId: '12583510',\n        });\n    </script>\n</div>",
-    "bottom": "<div>\n    <script type=\"text/javascript\">\n        aclib.runBanner({\n            zoneId: '12583510',\n        });\n    </script>\n</div>"
+    "top": "<script type=\"text/javascript\">\n  atOptions = { 'key' : 'ddde3016dc3adc570a036c7e71e20496', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} };\n</script>\n<script type=\"text/javascript\" src=\"https://bauval.org/22/ddde3016dc3adc570a036c7e71e20496\"></script>",
+    "mid": "<script type=\"text/javascript\">\n  atOptions = { 'key' : '12f88a0e06facee5999c736a1d1bcb18', 'format' : 'iframe', 'height' : 90, 'width' : 728, 'params' : {} };\n</script>\n<script type=\"text/javascript\" src=\"https://bauval.org/22/12f88a0e06facee5999c736a1d1bcb18\"></script>",
+    "bottom": "<script async fetchpriority='high' data-cfasync='false' src='https://bauval.org/21/60859f9eec4a3b94f187f1e2bfb1e061'></script><div id='container-60859f9eec4a3b94f187f1e2bfb1e061'></div>"
   },
   "notfound": "<!doctype html><html lang=\"fr\"><head><meta charset=\"utf-8\"><title>Page introuvable | Dar Sghira</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/assets/style.css\"></head><body><main class=\"wrap\"><h1>Page introuvable</h1><p>Revenez à <a href=\"/\">l'accueil</a>.</p></main></body></html>",
   "nav_ar": [
@@ -61,6 +61,6 @@
       "label": "Français"
     }
   ],
-  "ads_lib": "<script async id=\"aclib\" type=\"text/javascript\" src=\"//acscdn.com/script/aclib.js\"></script>",
+  "ads_lib": "",
   "footer_note": "Prices are checked monthly; confirm at the shop before you buy."
 }
