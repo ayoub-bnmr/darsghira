@@ -4,33 +4,36 @@ description: Organiser une petite cuisine marocaine : les trois zones, ce qui do
 slug: cuisine
 layout: article
 date: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-22
 priority: 0.7
 changefreq: monthly
 ---
-<p class="lead">Une cuisine de quatre mètres carrés suffit pour cuisiner tous les jours, à condition d'être organisée en trois zones et de refuser ce qui n'y a pas sa place. La plupart des petites cuisines sont encombrées, pas petites.</p>
+<p class="lead">Une cuisine de quatre mètres carrés peut fonctionner, à condition d'accepter une chose : elle ne peut pas tout faire. Elle ne reçoit pas dix personnes, elle ne stocke pas trois mois de provisions, et elle ne reçoit pas un robot ménager qui ne sort jamais. Une fois cela accepté, le reste est de l'organisation.</p>
 
-<h2>Les trois zones</h2>
+<h2>La règle du triangle</h2>
+<p>Trois zones doivent être proches et dégagées : le lavage, la cuisson, le froid. Si vous devez traverser la pièce pour aller du frigo à la gazinière, vous perdrez du temps à chaque repas. Dans quatre mètres carrés, ces trois zones tiennent sur un seul côté, dans cet ordre : frigo, plan de travail, cuisson, évier.</p>
+
+<h2>Le plan de travail : le plus possible, le plus vide possible</h2>
 <ul>
-<li><strong>Laver</strong> : l'évier, avec un égouttoir qui se replie, et rien d'autre autour.</li>
-<li><strong>Couper</strong> : la seule surface de travail libre, à côté de l'évier. C'est la zone qui disparaît en premier et qui compte le plus.</li>
-<li><strong>Cuire</strong> : les feux, avec une seule rangée d'ustensiles à portée de main, accrochés au mur plutôt que posés.</li>
-</ul>
-<p>Si ces trois zones se chevauchent, la cuisine est mal organisée même si elle est grande.</p>
-
-<h2>Ce qui reste sur le plan de travail</h2>
-<p>Trois choses au maximum : la planche à découper, la bouilloire ou la cafetière, et un bocal d'ustensiles. Tout le reste se range. Un plan de travail vide vaut plus que n'importe quel meuble supplémentaire.</p>
-
-<h2>Ce qui sort de la cuisine</h2>
-<ul>
-<li>Le four à micro-ondes s'il ne sert qu'à réchauffer du café : il prend la place d'une zone de travail.</li>
-<li>Les appareils à usage unique : gaufrier, machine à pain, friteuse. S'ils n'ont pas servi depuis six mois, ils n'ont pas besoin d'être dans la cuisine.</li>
-<li>Les réserves achetées en gros, si elles n'ont pas de placard fermé.</li>
-<li>Les objets décoratifs sur les meubles hauts.</li>
+<li>Dégagez la surface de tout ce qui ne sert pas chaque jour.</li>
+<li>Un seul appareil peut rester sorti : celui que vous utilisez tous les jours.</li>
+<li>Si la surface est trop courte, une planche posée sur l'évier ou un petit meuble roulant fait un plan de travail mobile.</li>
 </ul>
 
-<h2>La hauteur, l'arme secrète</h2>
-<p>Dans une petite cuisine, le mur au-dessus du plan de travail est vide et utile : une barre magnétique pour les couteaux, une étagère peu profonde pour les épices et l'huile, des crochets sous les meubles hauts pour les tasses. Tout ce qui s'accroche ne prend pas de place.</p>
+<h2>Le stockage vertical</h2>
+<p>Dans une petite cuisine, on range en hauteur, pas en surface. Trois niveaux : ce que vous utilisez tous les jours à hauteur des yeux et de la main, ce que vous utilisez chaque semaine au-dessus, ce qui sert rarement en haut. Les produits lourds restent en bas.</p>
+<p>Les portes intérieures sont une surface gratuite : crochets, petites étagères, range-épices. Ce qui est suspendu ne prend pas de place au sol.</p>
 
-<h2>Ce qui coûte cher et ne sert à rien</h2>
-<p>Un plan de travail en marbre dans une cuisine de location, une hotte puissante si la cuisine est déjà ventilée, et un îlot central dans quatre mètres carrés. Avant d'acheter, mesurez et vivez une semaine avec l'existant : ce qui manque vraiment apparaît en une semaine, pas en un après-midi de magasinage.</p>
+<h2>Ce qu'il faut sortir</h2>
+<ul>
+<li>Les appareils qui n'ont pas servi depuis six mois.</li>
+<li>Les ustensiles en double : trois couteaux identiques, deux louches.</li>
+<li>La vaisselle de réception, si vous n'avez pas de place pour la recevoir.</li>
+<li>Les boîtes sans couvercle et les couvercles sans boîte.</li>
+</ul>
+
+<h2>Le nettoyage en quatre mètres carrés</h2>
+<p>Une petite cuisine se salit plus vite parce que tout est proche. Deux gestes quotidiens suffisent : essuyer le plan de travail après chaque repas, et vider l'évier avant de dormir. Une fois par semaine, les plaques et le dessous des meubles. Ce qui s'accumule dans une petite cuisine ne se voit plus au bout de deux semaines.</p>
+
+<h2>Ce que cette page ne donne pas</h2>
+<p>Aucun prix d'aménagement et aucune marque : les prix varient trop et une recommandation de marque vieillit mal. Les principes, eux, ne changent pas.</p>
