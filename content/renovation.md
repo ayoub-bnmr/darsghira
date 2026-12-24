@@ -50,3 +50,6 @@ changefreq: monthly
 
 <h2>Ce que cette page ne donne pas</h2>
 <p>Aucun prix de travaux ni de matériaux : ils varient par ville, par artisan et par période, et un chiffre donné ici serait faux chez vous. Demandez trois devis écrits, c'est la seule comparaison qui vaille.</p>
+
+<h2>Combien de peinture et de carrelage ?</h2>
+<p>Avant d'acheter, sortez les quantités avec vos propres mesures : <a href="/calcul-travaux/">le calcul de peinture, de carrelage et de plinthes</a>. Cela évite le pot en trop et le carton manquant au milieu du chantier.</p>
