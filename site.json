@@ -1,66 +1,68 @@
 {
- "name": "Dar Sghira",
- "tagline": "Habiter petit au Maroc : rangement, salon, cuisine et rénovation pas chère, avec la pièce du mois et les prix vérifiés.",
- "base_url": "https://ayoub-bnmr.github.io/darsghira",
- "default_lang": "fr",
- "dir": "ltr",
- "publisher": "Ayoub Bnmr",
- "goatcounter": "https://darsghira.goatcounter.com/count",
- "default_image": "assets/share.jpg",
- "label_home": "Accueil",
- "label_updated": "Mis à jour le",
- "label_checked_sep": " · Vérifié le ",
- "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://*.adsterra.com https://*.highperformanceformat.com https://*.bauval.org https://bauval.org https://gc.zgo.at https://acscdn.com https://*.adcash.com https://yamaexchange.com https://*.yamaexchange.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
- "nav": [
-  {
-   "slug": "piece-du-mois",
-   "label": "La pièce du mois"
+  "name": "Dar Sghira",
+  "tagline": "Habiter petit au Maroc : rangement, salon, cuisine et rénovation pas chère, avec la pièce du mois et les prix vérifiés.",
+  "base_url": "https://ayoub-bnmr.github.io/darsghira",
+  "default_lang": "fr",
+  "dir": "ltr",
+  "publisher": "Ayoub Bnmr",
+  "goatcounter": "https://darsghira.goatcounter.com/count",
+  "default_image": "assets/share.jpg",
+  "label_home": "Accueil",
+  "label_updated": "Mis à jour le",
+  "label_checked_sep": " · Vérifié le ",
+  "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://*.adsterra.com https://*.highperformanceformat.com https://*.bauval.org https://bauval.org https://gc.zgo.at https://acscdn.com https://*.adcash.com https://yamaexchange.com https://*.yamaexchange.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
+  "nav": [
+    {
+      "slug": "piece-du-mois",
+      "label": "La pièce du mois"
+    },
+    {
+      "slug": "rangement",
+      "label": "Rangement"
+    },
+    {
+      "slug": "cuisine",
+      "label": "Cuisine"
+    },
+    {
+      "slug": "renovation",
+      "label": "Rénovation"
+    },
+    {
+      "slug": "ar",
+      "label": "العربية"
+    }
+  ],
+  "ads": {
+    "top": "",
+    "mid": "",
+    "bottom": "<div>\n    <script type=\"text/javascript\">\n        aclib.runBanner({\n            zoneId: '12583510',\n        });\n    </script>\n</div>"
   },
-  {
-   "slug": "rangement",
-   "label": "Rangement"
-  },
-  {
-   "slug": "cuisine",
-   "label": "Cuisine"
-  },
-  {
-   "slug": "renovation",
-   "label": "Rénovation"
-  },
-  {
-   "slug": "ar",
-   "label": "العربية"
-  }
- ],
- "ads": {
-  "top": "",
-  "mid": "",
-  "bottom": "<div>\n    <script type=\"text/javascript\">\n        aclib.runBanner({\n            zoneId: '12583510',\n        });\n    </script>\n</div>"
- },
- "notfound": "<!doctype html><html lang=\"fr\"><head><meta charset=\"utf-8\"><title>Page introuvable | Dar Sghira</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/assets/style.css\"></head><body><main class=\"wrap\"><h1>Page introuvable</h1><p>Revenez à <a href=\"/\">l'accueil</a>.</p></main></body></html>",
- "nav_ar": [
-  {
-   "slug": "piece-du-mois",
-   "label": "قطعة الشهر"
-  },
-  {
-   "slug": "ar/rangement",
-   "label": "التخزين"
-  },
-  {
-   "slug": "cuisine",
-   "label": "المطبخ"
-  },
-  {
-   "slug": "renovation",
-   "label": "الترميم"
-  },
-  {
-   "slug": "",
-   "label": "Français"
-  }
- ],
- "ads_lib": "<script id=\"aclib\" type=\"text/javascript\" src=\"//acscdn.com/script/aclib.js\"></script>",
- "footer_note": "Prices are checked monthly; confirm at the shop before you buy."
+  "notfound": "<!doctype html><html lang=\"fr\"><head><meta charset=\"utf-8\"><title>Page introuvable | Dar Sghira</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/assets/style.css\"></head><body><main class=\"wrap\"><h1>Page introuvable</h1><p>Revenez à <a href=\"/\">l'accueil</a>.</p></main></body></html>",
+  "nav_ar": [
+    {
+      "slug": "piece-du-mois",
+      "label": "قطعة الشهر"
+    },
+    {
+      "slug": "ar/rangement",
+      "label": "التخزين"
+    },
+    {
+      "slug": "cuisine",
+      "label": "المطبخ"
+    },
+    {
+      "slug": "renovation",
+      "label": "الترميم"
+    },
+    {
+      "slug": "",
+      "label": "Français"
+    }
+  ],
+  "ads_lib": "<script id=\"aclib\" type=\"text/javascript\" src=\"//acscdn.com/script/aclib.js\"></script>",
+  "footer_note": "Prices are checked monthly; confirm at the shop before you buy.",
+  "daily_label": "Le geste du jour",
+  "daily_label_ar": "خطوة اليوم"
 }
