@@ -260,6 +260,7 @@ def render(meta, body, pages):
     printbtn = '<button class="printbtn" onclick="window.print()">Print this page</button>' if meta.get("print") == "yes" else ""
 
     ads_on = any((c.get("ads", {}).get(k) or "").strip() for k in ("top","mid","bottom"))
+    popunder_tag = (c.get("popunder") or "")
     ads_lib_tag = (c.get("ads_lib") or "") if ads_on else ""
     script_tag = ('<script src="%s/%s?v=%s" defer></script>' % (base, meta["script"].lstrip("/"), script_ver(meta["script"]))) if meta.get("script") else ""
     daily = daily_pick(pages, meta, base) if meta["slug"] in ("index", "ar", "fr", "en") else ""
@@ -287,7 +288,7 @@ def render(meta, body, pages):
 <link rel="stylesheet" href="{base}/assets/style.css">
 <link rel="alternate" type="application/rss+xml" title="{esc(c['name'])}" href="{base}/feed.xml">
 {gc_tag}
-{ads_lib_tag}
+{ads_lib_tag}{popunder_tag}
 <script src="{base}/assets/ad-guard.js?v=71b9fa38" defer></script>
 {script_tag}
 {''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)}
